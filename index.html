@@ -3,179 +3,55 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>FairPlay Chile - Administración de Condominios</title>
-
+    <title>Inicio - FairPlay Chile</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
-
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
-
-    <style>
-        .service-icon {
-            font-size: 3rem;
-            color: #0d6efd; 
-        }
-    </style>
 </head>
-<body>
+<body class="d-flex flex-column min-vh-100">
 
     <nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top shadow-sm">
         <div class="container">
-            <a class="navbar-brand" href="#">
-                <strong>FairPlay Chile</strong>
-            </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <a class="navbar-brand" href="index.html"><strong>FairPlay Chile</strong></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
                 <span class="navbar-toggler-icon"></span>
             </button>
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav ms-auto">
                     <li class="nav-item">
-                        <a class="nav-link" href="#inicio">Inicio</a>
+                        <a class="nav-link active" href="index.html">Inicio</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="#quienes-somos">Quiénes Somos</a>
+                        <a class="nav-link" href="quienes-somos.html">Quiénes Somos</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="#servicios">Servicios</a>
+                        <a class="nav-link" href="servicios.html">Servicios</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link btn btn-primary text-white ms-lg-3 px-3" href="#contacto">Contacto</a>
+                        <a class="nav-link btn btn-primary text-white ms-lg-3 px-3" href="contacto.html">Contacto</a>
                     </li>
                 </ul>
             </div>
         </div>
     </nav>
 
-    <main>
+    <main class="flex-grow-1">
         <section id="inicio" class="py-5" style="background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('assets/images/hero-background.jpg'); background-size: cover; background-position: center;">
             <div class="container text-center text-white py-5">
                 <div class="row">
                     <div class="col-lg-8 mx-auto">
                         <h1 class="display-4 fw-bold">Administración de Condominios con Transparencia y Eficiencia</h1>
                         <p class="lead my-4">Llevamos la tranquilidad y el orden a tu comunidad en la Quinta Región, con una gestión profesional y cercana.</p>
-                        <a href="#servicios" class="btn btn-primary btn-lg mx-2">Conoce Nuestros Servicios</a>
-                        <a href="#contacto" class="btn btn-outline-light btn-lg mx-2">Solicita una Cotización</a>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="quienes-somos" class="py-5 bg-light">
-            <div class="container">
-                <div class="row align-items-center">
-                    <div class="col-md-6 mb-4 mb-md-0">
-                        <img src="https://images.pexels.com/photos/3184418/pexels-photo-3184418.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" class="img-fluid rounded shadow-sm" alt="Equipo de FairPlay Chile en reunión">
-                    </div>
-                    <div class="col-md-6">
-                        <h2 class="display-5 fw-bold">Pasión por la Gestión Comunitaria</h2>
-                        <p class="text-muted mb-4">Conoce la historia y los valores que nos impulsan.</p>
-                        <p>FairPlay Chile nació de la convicción de que una buena administración es la clave para una comunidad feliz y segura. Fundada por un profesional con una profunda vocación de servicio, nuestra empresa se basa en los pilares de la <strong>honestidad, la eficiencia y la comunicación directa.</strong></p>
-                        <p>Aunque actualmente centramos nuestra operación en las diversas comunidades de la Quinta Región, nuestro compromiso es con el crecimiento y la excelencia. Aspiramos a convertirnos en un referente a nivel nacional, llevando nuestro sello de calidad y gestión 'FairPlay' a cada rincón de Chile.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="servicios" class="py-5">
-            <div class="container">
-                <div class="text-center mb-5">
-                    <h2 class="display-5 fw-bold">Soluciones Integrales para tu Condominio</h2>
-                    <p class="lead text-muted">Nos encargamos de todo para que tú no tengas que preocuparte por nada.</p>
-                </div>
-                <div class="row g-4">
-                    <div class="col-md-6 col-lg-3">
-                        <div class="card h-100 text-center shadow-sm">
-                            <div class="card-body">
-                                <i class="bi bi-cash-coin service-icon mb-3"></i>
-                                <h5 class="card-title fw-bold">Gestión Financiera</h5>
-                                <p class="card-text">Administración transparente de gastos comunes, fondos de reserva, pago a proveedores e informes periódicos.</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-6 col-lg-3">
-                        <div class="card h-100 text-center shadow-sm">
-                            <div class="card-body">
-                                <i class="bi bi-gear-fill service-icon mb-3"></i>
-                                <h5 class="card-title fw-bold">Administración Operativa</h5>
-                                <p class="card-text">Coordinación y supervisión del personal, y gestión del mantenimiento preventivo y correctivo de las instalaciones.</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-6 col-lg-3">
-                        <div class="card h-100 text-center shadow-sm">
-                            <div class="card-body">
-                                <i class="bi bi-people-fill service-icon mb-3"></i>
-                                <h5 class="card-title fw-bold">Atención a Residentes</h5>
-                                <p class="card-text">Canal de comunicación directo y eficiente para atender las solicitudes, dudas y emergencias de los residentes.</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-6 col-lg-3">
-                        <div class="card h-100 text-center shadow-sm">
-                            <div class="card-body">
-                                <i class="bi bi-shield-check service-icon mb-3"></i>
-                                <h5 class="card-title fw-bold">Normativa y Convivencia</h5>
-                                <p class="card-text">Velamos por el cumplimiento del reglamento, mediando en conflictos y fomentando un ambiente de respeto.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-        
-        <section id="contacto" class="py-5 bg-light">
-            <div class="container">
-                <div class="text-center mb-5">
-                    <h2 class="display-5 fw-bold">Conversemos sobre tu Comunidad</h2>
-                    <p class="lead text-muted">Envíanos un mensaje y te contactaremos a la brevedad para ofrecerte una solución a tu medida.</p>
-                </div>
-                <div class="row">
-                    <div class="col-lg-5 mb-4 mb-lg-0">
-                        <div class="d-flex align-items-center mb-3">
-                            <div class="fs-2 text-primary me-3"><i class="bi bi-telephone-fill"></i></div>
-                            <div>
-                                <h5 class="mb-0">Teléfono</h5>
-                                <p class="mb-0 text-muted">+56 9 XXXX XXXX</p>
-                            </div>
-                        </div>
-                        <div class="d-flex align-items-center mb-3">
-                            <div class="fs-2 text-primary me-3"><i class="bi bi-envelope-fill"></i></div>
-                            <div>
-                                <h5 class="mb-0">Email</h5>
-                                <p class="mb-0 text-muted">contacto@fairplaychile.cl</p>
-                            </div>
-                        </div>
-                         <div class="d-flex align-items-center">
-                            <div class="fs-2 text-primary me-3"><i class="bi bi-geo-alt-fill"></i></div>
-                            <div>
-                                <h5 class="mb-0">Ubicación</h5>
-                                <p class="mb-0 text-muted">Servicios en toda la Quinta Región, Chile.</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-lg-7">
-                        <form action="#" method="POST"> <div class="mb-3">
-                                <label for="nombre" class="form-label">Nombre Completo</label>
-                                <input type="text" class="form-control" id="nombre" required>
-                            </div>
-                            <div class="mb-3">
-                                <label for="email" class="form-label">Correo Electrónico</label>
-                                <input type="email" class="form-control" id="email" required>
-                            </div>
-                            <div class="mb-3">
-                                <label for="mensaje" class="form-label">Mensaje</label>
-                                <textarea class="form-control" id="mensaje" rows="4" required></textarea>
-                            </div>
-                            <button type="submit" class="btn btn-primary w-100">Enviar Mensaje</button>
-                        </form>
+                        <a href="servicios.html" class="btn btn-primary btn-lg mx-2">Conoce Nuestros Servicios</a>
+                        <a href="contacto.html" class="btn btn-outline-light btn-lg mx-2">Solicita una Cotización</a>
                     </div>
                 </div>
             </div>
         </section>
     </main>
 
-    <footer class="bg-dark text-white text-center p-3">
+    <footer class="bg-dark text-white text-center p-3 mt-auto">
         <div class="container">
-            <p>&copy; 2025 FairPlay Chile. Todos los derechos reservados.</p>
+            <p class="mb-0">&copy; 2025 FairPlay Chile. Todos los derechos reservados.</p>
         </div>
     </footer>
 
